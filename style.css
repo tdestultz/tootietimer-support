@@ -1,0 +1,13 @@
+:root { font: 112%/1.6 system-ui, sans-serif; color: #142b47; background: #edf6ff; }
+body { max-width: 39rem; margin: 2rem auto; padding: 0 1.2rem 3rem; }
+nav, header { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+nav { border-bottom: 2px solid #b6d9fc; padding-bottom: 1rem; }
+nav strong { margin-right: auto; }
+a { color: #124f91; text-underline-offset: .18em; }
+header img { border-radius: 22%; width: 4rem; height: 4rem; }
+header { margin: 2.5rem 0 1rem; }
+h1, h2 { line-height: 1.2; letter-spacing: -.025em; }
+h1 { margin: 0; font-size: 2rem; }
+h2 { margin: 1.8rem 0 .4rem; font-size: 1.25rem; }
+p { margin: .35rem 0 1rem; }
+section { background: white; padding: .1rem 1.3rem 1rem; border-radius: 1rem; }
